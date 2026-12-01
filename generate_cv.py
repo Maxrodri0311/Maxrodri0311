@@ -26,7 +26,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
   <h1>Maximiliano Rodriguez</h1>
-  <div class="subtitle">Principal Software Architect & Data Engineer</div>
+  <div class="subtitle">Python Backend, Data & Applied AI Engineer</div>
   <div class="contact">
     Misiones, Argentina (Open to Remote / Relocation) • 
     <a href="mailto:maxrodri0311@gmail.com">maxrodri0311@gmail.com</a> • 
@@ -37,13 +37,13 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <h2>Executive Summary</h2>
   <p style="font-size: 9pt; color: #1e293b; margin: 4px 0 8px 0;">
-    System Architect and Software Engineer with specialized focus in Zero-Trust cloud infrastructure (OCI), distributed event-driven pipelines, and high-performance AI inference engines. Pursuing a Bachelor of Science in Cyberdefense (UNDEF). Proven track record of architecting decoupled microservices in Spring Boot and FastAPI, reducing memory consumption by 82% via INT8 quantization and designing tamper-proof cryptographic audit ledgers.
+    Python Backend, Data, and Applied AI Engineer with specialized focus in Zero-Trust cloud infrastructure (OCI), distributed event-driven pipelines, and high-performance AI inference engines. Completed coursework for the Bachelor of Science in Cyberdefense (UNDEF). Proven track record of building decoupled microservices in Spring Boot and FastAPI, reducing memory consumption by 82% via INT8 quantization and designing tamper-proof cryptographic audit ledgers.
   </p>
 
   <h2>Production Engineering Projects</h2>
   <div class="item">
     <div class="item-header"><span>TECHMIND — Enterprise AI Microservices Platform</span><span>Remote</span></div>
-    <div class="item-sub"><span>Principal Software Architect & Lead Engineer</span><span>Java 17, Spring Boot 3, FastAPI, ONNX, MySQL, OCI</span></div>
+    <div class="item-sub"><span>Cloud & AI Engineer</span><span>Java 17, Spring Boot 3, FastAPI, ONNX, MySQL, OCI</span></div>
     <ul>
       <li>Optimized AI inference RAM from 2.5 GB to 110 MB (-82%) and latency from 1500ms to &lt;18ms using INT8 quantization with ONNX Runtime and NumPy vectorization.</li>
       <li>Enforced 100% data deduplication and referential integrity across MySQL tables via content-based SHA-256 cryptographic hashing pipelines.</li>
@@ -53,7 +53,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <div class="item">
     <div class="item-header"><span>DATA SENTINEL — Zero-Trust Financial Compliance Ledger</span><span>Remote</span></div>
-    <div class="item-sub"><span>Principal Software Architect</span><span>Python, FastAPI, PostgreSQL, AES-256-GCM, Scikit-Learn, SHAP</span></div>
+    <div class="item-sub"><span>Backend & SecOps Engineer</span><span>Python, FastAPI, PostgreSQL, AES-256-GCM, Scikit-Learn, SHAP</span></div>
     <ul>
       <li>Maintained sub-3ms API latency during CPU-bound ML inference by offloading Isolation Forest and SHAP models to an asynchronous ProcessPoolExecutor.</li>
       <li>Engineered an append-only cryptographic ledger with PL/pgSQL triggers, achieving 100% rejection of unauthorized UPDATE/DELETE attempts.</li>
@@ -81,7 +81,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <h2>Education & Verified Credentials</h2>
   <div class="item">
-    <div class="item-header"><span>Licenciatura en Ciberdefensa (Bachelor in Cyberdefense)</span><span>In Progress</span></div>
+    <div class="item-header"><span>Licenciatura en Ciberdefensa (Bachelor in Cyberdefense)</span><span>Coursework Completed</span></div>
     <div class="item-sub"><span>Universidad de la Defensa Nacional (UNDEF)</span><span>Buenos Aires, Argentina</span></div>
   </div>
   <div class="item">
