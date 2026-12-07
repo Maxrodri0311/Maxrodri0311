@@ -43,7 +43,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <h2>Production Engineering Projects</h2>
   <div class="item">
     <div class="item-header"><span>TECHMIND — Enterprise AI Microservices Platform</span><span>Remote</span></div>
-    <div class="item-sub"><span>Cloud & AI Engineer</span><span>Java 17, Spring Boot 3, FastAPI, ONNX, MySQL, OCI</span></div>
+    <div class="item-sub"><span>Cloud & AI Engineer</span><span>Java 21, Spring Boot 4, FastAPI, ONNX, MySQL, OCI</span></div>
     <ul>
       <li>Optimized AI inference RAM from 2.5 GB to 110 MB (-82%) and latency from 1500ms to &lt;18ms using INT8 quantization with ONNX Runtime and NumPy vectorization.</li>
       <li>Enforced 100% data deduplication and referential integrity across MySQL tables via content-based SHA-256 cryptographic hashing pipelines.</li>
@@ -73,8 +73,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <h2>Technical Skills</h2>
   <div class="skills-grid">
     <div class="skills-row"><span class="skills-label">Cloud & Infrastructure:</span> Oracle Cloud Infrastructure (OCI), Docker, Linux (Bash), NGINX, GitHub Actions, GitOps, CI/CD.</div>
-    <div class="skills-row"><span class="skills-label">Languages & Runtimes:</span> Python 3.12+, Java 17+, SQL / PL-SQL, JavaScript/TypeScript, HTML5/CSS3.</div>
-    <div class="skills-row"><span class="skills-label">Frameworks & Tools:</span> FastAPI, Spring Boot 3, ONNX Runtime, Pydantic V2, Pandas, NumPy, Scikit-Learn.</div>
+    <div class="skills-row"><span class="skills-label">Languages & Runtimes:</span> Python 3.12+, Java 21, SQL / PL-SQL, JavaScript/TypeScript, HTML5/CSS3.</div>
+    <div class="skills-row"><span class="skills-label">Frameworks & Tools:</span> FastAPI, Spring Boot 4, ONNX Runtime, Pydantic V2, Pandas, NumPy, Scikit-Learn.</div>
     <div class="skills-row"><span class="skills-label">Databases & Streaming:</span> PostgreSQL, ClickHouse, Redpanda (Kafka), MySQL 8.0, Redis, Oracle Autonomous Database.</div>
     <div class="skills-row"><span class="skills-label">Security & Standards:</span> Zero-Trust Architecture, AES-256-GCM, Threat Intelligence, GRC Compliance, Cryptographic Ledgers.</div>
   </div>

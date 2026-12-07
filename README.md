@@ -27,7 +27,7 @@ flowchart LR
 
     subgraph GATEWAY ["2. Edge DMZ Subnet (OCI)"]
         NGINX["NGINX Reverse Proxy / TLS 1.3"]
-        SPRING["Spring Boot 3 Gateway (Java 17)"]
+        SPRING["Spring Boot 4.0.7 Gateway (Java 21)"]
         DB[("MySQL 8.0 / PostgreSQL")]
         NGINX --> SPRING
         SPRING --> DB
@@ -55,10 +55,10 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | **[SnapPass](https://github.com/Maxrodri0311/SnapPass)** | *Solana/Anchor (Rust) • FastAPI Gasless Relayer • React/TS* | **[🌐 Live Demo](https://snappass-solana.vercel.app)** · **[🎬 Video Demo](https://youtu.be/o_slzYxHRKk)** | Gasless prepaid vouchers, scoped virtual cards & AI safe-spend guardrails on Solana Devnet (0 SOL, 0 extensions). |
 | **[Talent Acquisition AI Matching Engine](https://github.com/Maxrodri0311/talent-acquisition-ai-matching-engine)** | *Applied AI • Vector Search • DuckDB OLAP* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/talent-acquisition-ai-matching-engine/)** | Two-stage AI matching (12k/s), Zero-Trust prompt firewall, NYC Law 144 compliance, 3-tier triage. |
-| **[Data Sentinel](https://github.com/Maxrodri0311/Data_Sentinel)** | *FinTech • XAI Fraud • AES-256-GCM* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/Data_Sentinel/)** | Multi-tolerance reconciliation ($148\text{k+ tx}$), SHAP TreeExplainer, immutable cryptographic hash-chain. |
+| **[Data Sentinel](https://github.com/Maxrodri0311/Data_Sentinel)** | *FinTech • XAI Fraud • AES-256-GCM* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/Data_Sentinel/)** | Idempotent multi-tolerance reconciliation, SHAP TreeExplainer, AES-256-GCM encryption & SHA-256 hash-chain. |
 | **[Healthcare AI Anomaly Engine](https://github.com/Maxrodri0311/Healthcare_Anomaly_Public)** | *Unsupervised ML • Plotly.js • Healthcare* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/Healthcare_Anomaly_Public/)** | Isolation Forest multi-dimensional outlier detection on 50k+ Medicare claims (<3ms/row). |
 | **[SaaS Churn Intelligence](https://github.com/Maxrodri0311/SaaS-Customer-Retention-Analytics-Pipeline-with-ML)** | *Predictive ML • Survival Cohorts • Scikit* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/SaaS-Customer-Retention-Analytics-Pipeline-with-ML/)** | SMOTE-balanced Logistic Regression (AUC 0.842), 24-month cohort survival curves protecting $1.42M ARR. |
-| **[Aegis Stream](https://github.com/Maxrodri0311/aegis-stream)** | *Streaming • Redpanda • ClickHouse OLAP* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/aegis-stream/)** | Real-time SIEM event streaming (>50,000 evts/s) with ClickHouse MergeTree columnar partitioning. |
+| **[Aegis Stream](https://github.com/Maxrodri0311/aegis-stream)** | *Streaming • Redpanda • ClickHouse OLAP* | **[🌐 Live Web Demo](https://Maxrodri0311.github.io/aegis-stream/)** | Streaming SIEM telemetry prototype pairing Dockerized Redpanda + ClickHouse MergeTree DDL with AsyncIO producer/consumer. |
 | **[TechMind](https://github.com/Maxrodri0311/techmind-ai-platform)** | *FastAPI • ONNX INT8 • Spring Boot • OCI* | **[🏛️ Architecture Spec](https://github.com/Maxrodri0311/techmind-ai-platform)** | Dual-Subnet OCI Cloud DMZ, local ONNX INT8 inference (<18ms), Groq LPU resilient cascading. |
 | **[Logistics Analytics Hub](https://github.com/Maxrodri0311/logistics-executive-analytics-hub)** | *DuckDB • Kimball Star Schema • Power BI* | **[📊 25+ DAX Measures](https://github.com/Maxrodri0311/logistics-executive-analytics-hub)** | In-memory OLAP data mart, C-Level Excel workbook, and sub-15ms spatial query views. |
 
@@ -91,9 +91,9 @@ flowchart LR
 #### Backend & AI Runtimes
 <p>
   <img src="https://img.shields.io/badge/Python_3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java_17+-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/ONNX_Runtime_INT8-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
   <img src="https://img.shields.io/badge/Pydantic_V2-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic">
 </p>
